@@ -1,0 +1,94 @@
+/* StudySpace design tokens — exported from Figma file "StudySpace — UI Kit & Design"
+   Collections: Color (Light / Dark modes), Spacing & Radius, text and effect styles.
+   Naming mirrors the Figma variables' WEB code syntax: color/bg/page -> --color-bg-page. */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Color (semantic, Light | Dark) ---------- */
+  --color-primary-default: light-dark(#3b5bdb, #6a85f5);
+  --color-primary-hover:   light-dark(#364fc7, #91a7ff);
+  --color-primary-pressed: light-dark(#2b3f9e, #bac8ff);
+  --color-primary-subtle:  light-dark(#eef2ff, #1e2b6b);
+  --color-secondary-default: light-dark(#7c3aed, #c4b5fd);
+  --color-secondary-subtle:  light-dark(#f5f3ff, #2e1065);
+
+  --color-bg-page:     light-dark(#f8f9fc, #0b0e16);
+  --color-bg-surface:  light-dark(#ffffff, #131722);
+  --color-bg-muted:    light-dark(#f1f3f8, #1f2433);
+  --color-bg-disabled: light-dark(#e4e7ef, #1f2433);
+
+  --color-border-default: light-dark(#e4e7ef, #343a4d);
+  --color-border-strong:  light-dark(#cdd2de, #4b5165);
+  --color-border-focus:   light-dark(#4c6ef5, #6a85f5);
+  --color-border-error:   light-dark(#dc2626, #fca5a5);
+
+  --color-text-primary:    light-dark(#131722, #f8f9fc);
+  --color-text-secondary:  light-dark(#4b5165, #9aa1b2);
+  --color-text-tertiary:   light-dark(#6b7286, #8a90a2);
+  --color-text-disabled:   light-dark(#9aa1b2, #4b5165);
+  --color-text-on-primary: light-dark(#ffffff, #0b0e16);
+  --color-text-link:       light-dark(#3b5bdb, #91a7ff);
+
+  --color-success-default: #16a34a;
+  --color-success-subtle:  light-dark(#ecfdf3, #14532d);
+  --color-success-text:    light-dark(#15803d, #86efac);
+  --color-warning-default: #f59e0b;
+  --color-warning-subtle:  light-dark(#fffbeb, #78350f);
+  --color-warning-text:    light-dark(#b45309, #fcd34d);
+  --color-error-default:   #dc2626;
+  --color-error-subtle:    light-dark(#fef2f2, #7f1d1d);
+  --color-error-text:      light-dark(#b91c1c, #fca5a5);
+  --color-info-default:    #0284c7;
+  --color-info-subtle:     light-dark(#f0f9ff, #0c4a6e);
+  --color-info-text:       light-dark(#0369a1, #7dd3fc);
+
+  /* ---------- Spacing (4px base) ---------- */
+  --spacing-2xs: 2px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-base: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* ---------- Radius ---------- */
+  --radius-none: 0;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* ---------- Typography (Inter) : weight size/line-height ---------- */
+  --font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-display: 700 48px/56px var(--font-family);
+  --text-h1: 700 36px/44px var(--font-family);
+  --text-h2: 600 28px/36px var(--font-family);
+  --text-h3: 600 22px/30px var(--font-family);
+  --text-h4: 600 18px/26px var(--font-family);
+  --text-body-lg: 400 18px/28px var(--font-family);
+  --text-body-md: 400 16px/24px var(--font-family);
+  --text-body-sm: 400 14px/20px var(--font-family);
+  --text-label-lg: 600 16px/24px var(--font-family);
+  --text-label-md: 500 14px/20px var(--font-family);
+  --text-label-sm: 500 12px/16px var(--font-family);
+  --text-caption: 400 12px/16px var(--font-family);
+  --text-overline: 600 11px/16px var(--font-family);
+
+  /* ---------- Effects ---------- */
+  --shadow-sm: 0 1px 2px #1018280f, 0 1px 3px #10182814;
+  --shadow-md: 0 4px 12px -2px #10182814, 0 2px 4px -2px #1018280a;
+  --shadow-lg: 0 12px 24px -4px #1018281f, 0 4px 8px -2px #1018280f;
+  --focus-ring: 0 0 0 4px #4c6ef54d;
+
+  /* ---------- Layout grid ---------- */
+  --container: 1200px;   /* Desktop 12 col, offset 120 at 1440 */
+  --gutter: 24px;
+}
+
+/* Theme can be forced by the viewer or by the in-app toggle (Profile → Тёмная тема) */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"]  { color-scheme: dark; }
